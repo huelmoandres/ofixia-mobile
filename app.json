@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "marketplace-mobile",
-    "slug": "marketplace-mobile",
+    "name": "Ofixia",
+    "slug": "ofixia-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
